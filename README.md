@@ -1,5 +1,9 @@
 # Firebase FCM Notification Library (PHP)
 
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/open-php/firebase-fcm-notification.svg?style=flat-square)](https://packagist.org/packages/open-php/firebase-fcm-notification)
+[![Total Downloads](https://img.shields.io/packagist/dt/open-php/firebase-fcm-notification.svg?style=flat-square)](https://packagist.org/packages/open-php/firebase-fcm-notification)
+[![License](https://img.shields.io/packagist/l/open-php/firebase-fcm-notification.svg?style=flat-square)](https://packagist.org/packages/open-php/firebase-fcm-notification)
+
 A robust and easy-to-use PHP library for sending Firebase Cloud Messaging (FCM) notifications using the Google HTTP v1 API.
 
 This library encapsulates the complexity of generating JWT tokens for Google Auth and making requests to the FCM v1 API.
@@ -94,8 +98,8 @@ Sends a notification.
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/mrsandipmandal/google-drive-uploader/issues)
-- **Source**: [GitHub Repository](https://github.com/mrsandipmandal/google-drive-uploader)
+- **Issues**: [GitHub Issues](https://github.com/mrsandipmandal/firebaseNotification/issues)
+- **Source**: [GitHub Repository](https://github.com/mrsandipmandal/firebaseNotification)
 
 ## License
 
